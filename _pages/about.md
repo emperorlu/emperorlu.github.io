@@ -20,8 +20,8 @@ redirect_from:
 <!-- I\'m Kai Lu, currently serving as an Assistant Researcher and Postdoctoral Fellow at Huazhong University of Science and Technology (HUST). My major is storage systems and techniques. I\'m in Parallel Data Storage Lab ([PDSL](https://github.com/PDS-Lab)) led by Prof. Jiguang Wan and Prof. Changsheng Xie. PDSL has long been devoted to the research of distributed storage systems, key-value storage and AI storage. -->
 
 # 🙋🏻‍♂️ About Me
-I am **Kai Lu**, a Postdoctoral Fellow at Huazhong University of Science and Technology (HUST).
-I work in the [Parallel Data Storage Lab (PDSL)](https://github.com/PDS-Lab) under Prof. Jiguang Wan and Prof. Changsheng Xie. I obtained my Ph.D. in Computer Architecture from the Wuhan National Laboratory for Optoelectronics at HUST in 2023, following a B.E. in Computer Science and Technology from the same university. 
+I am **Kai Lu**, an Assistant Researcher at Huazhong University of Science and Technology (HUST).
+I work in the [Parallel Data Storage Lab (PDSL)](https://github.com/PDS-Lab) under Prof. Jiguang Wan and Prof. Fei Wu. I obtained my Ph.D. in Computer Architecture from the Wuhan National Laboratory for Optoelectronics at HUST in 2023, following a B.E. in Computer Science and Technology from the same university. 
 My research focuses on distributed storage systems and AI storage, aiming to enable high-performance, scalable, and efficient distributed storage infrastructures for next-generation computing workloads.
 
 # 🔬 Research Interests
@@ -33,6 +33,9 @@ My current research focuses on **disaggregated memory systems for LLM inference*
 
 
 # 🔥 News
+- 2026.12: 🎉 Our paper CacheSculpt about efficient prefix cache system for agentic LLM serving has been accepted by **ACM TACO 2026**!
+Congratulations to Qiuyang!
+
 - 2026.06: 🎉  Our paper Buoy about efficient cache replacement for LLM prefix
 caching has been accepted by **SIGMOD 2027**!
 Congratulations to Liang Wang!
@@ -52,9 +55,14 @@ Congratulations to Qiuyang!
 
 # 📝 Publications 
 (* denotes corresponding author)
-## 2026
 
+## 2027
 * Liang Wang, Ranjun Jia, Kai Wang, **Kai Lu**\*, Jiguang Wan. Buoy: Efficient and Effective Cache Replacement for Prefix Caching. (SIGMOD 2027, CCF-A)
+
+
+## 2026
+* Qiuyang Zhang, Ding Tang, Yuang Chen, Zekun Ye, **Kai Lu**\*, Jiguang Wan, Zhihu Tan. 
+CacheSculpt: A Sparsification-Enabled Prefix Cache System for Agentic LLM Serving. (TACO 2026, CCF-A)
 
 * Qiuyang Zhang, Kai Zhou, Ding Tang, **Kai Lu**\*, Cheng Li, Zhenyu Yang, Peng Xu, Jiguang Wan. ScoutAttention: Efficient KV Cache Offloading via Layer-Ahead CPU Pre-computation for LLM Inference. (DAC 2026, CCF-A)
 
@@ -65,7 +73,7 @@ Congratulations to Qiuyang!
 * Qiuyang Zhang, Jiapin Wang, You Zhou\*, Peng Xu, **Kai Lu**\*, Jiguang Wan, Fei Wu, Tao Lu. [CEMU: Enabling Full-System Emulation of Computational Storage beyond Hardware Limits](https://dl.acm.org/doi/10.1145/3779212.3790137) (ASPLOS 2026, CCF-A) [Code](https://github.com/PDS-Lab/CEMU) 
 
 
-* Wei Tao, Xiaoyang Qu, Peiqiang Wang,Guokuan Li, Jiguang Wan, Kai Lu, Jianzong Wang. WindowQuant: Mixed-Precision KV Cache Quantization Based on Window-Level Similarity for VLMs Inference Optimization (TACO 2026, CCF-A)
+* Wei Tao, Xiaoyang Qu, Peiqiang Wang,Guokuan Li, Jiguang Wan, **Kai Lu**, Jianzong Wang. WindowQuant: Mixed-Precision KV Cache Quantization Based on Window-Level Similarity for VLMs Inference Optimization (TACO 2026, CCF-A)
 
 
 
